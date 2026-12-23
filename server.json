@@ -5,6 +5,10 @@
   "description": "Mark paper exams: free answer-key checks, paid AI draft readings, a teacher confirms every mark.",
   "version": "0.2.38",
   "websiteUrl": "https://gradeclap.com/agents/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-skills",
+  "repository": {
+    "url": "https://github.com/NusaAI/gradeclap-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://gradeclap.com/icon-512.png",
