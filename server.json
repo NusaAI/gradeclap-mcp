@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gradeclap/paper-exam-grading",
+  "title": "GradeClap: paper exam marking",
+  "description": "Mark paper exams: free answer-key checks, paid AI draft readings, a teacher confirms every mark.",
+  "version": "0.2.38",
+  "websiteUrl": "https://gradeclap.com/agents/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-skills",
+  "icons": [
+    {
+      "src": "https://gradeclap.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.gradeclap.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "documentation": "https://gradeclap.com/agents/",
+      "pricing": "https://gradeclap.com/pricing/",
+      "access": {
+        "free": "Connecting, answer-key validation and template lookup are free (0 credits).",
+        "paid": "AI reading through MCP needs a paid credit pack or an active School Workspace. Free starter credits work in the GradeClap app, not through MCP."
+      },
+      "privacy": "No student names or IDs needed. Full scans and class lists stay on the teacher's computer.",
+      "teacherReview": "Every AI reading is a draft that a teacher confirms."
+    }
+  }
+}

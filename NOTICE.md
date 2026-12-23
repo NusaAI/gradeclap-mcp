@@ -1,0 +1,1 @@
+The MIT License in this repository covers the files in `skills/` and `examples/` only. The GradeClap web app, the cloud service, the local `@gradeclap/mcp` package, the Claude Desktop extension, and the GradeClap name and logo are proprietary and are not licensed here. GradeClap is provided by PT Nusa Kecerdasan Buatan (Indonesia).

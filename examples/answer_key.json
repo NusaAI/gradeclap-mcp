@@ -1,0 +1,79 @@
+{
+  "valid": true,
+  "errors": [],
+  "problems": [],
+  "notes": [],
+  "summary": {
+    "mcq": 3,
+    "short": 3,
+    "working": 0,
+    "hand": 0
+  },
+  "key": {
+    "version": "answer_key_v1",
+    "exam": {
+      "id": "exam-1",
+      "title": "Imported Exam"
+    },
+    "mcq": [
+      {
+        "q": 1,
+        "key": "B",
+        "marks": 1,
+        "clo": "CLO1"
+      },
+      {
+        "q": 2,
+        "key": "D",
+        "marks": 1,
+        "clo": "CLO1"
+      },
+      {
+        "q": 3,
+        "key": "A",
+        "marks": 1,
+        "clo": "CLO2"
+      }
+    ],
+    "short": [
+      {
+        "q": 51,
+        "type": "number",
+        "marks": 2,
+        "clo": "CLO2",
+        "value": 9.81,
+        "tol": 0.05,
+        "unit": "m/s^2"
+      },
+      {
+        "q": 52,
+        "type": "formula",
+        "marks": 2,
+        "clo": "CLO3",
+        "accept": [
+          "CO2"
+        ]
+      },
+      {
+        "q": 53,
+        "type": "text",
+        "marks": 2,
+        "clo": "CLO3",
+        "accept": [
+          "photosynthesis",
+          "fotosintesis"
+        ]
+      }
+    ],
+    "working": []
+  },
+  "recommended_card": {
+    "template": "combined_a4_v23",
+    "extra_pages": [],
+    "fits": true,
+    "reason": "3 MCQ and 3 short answer(s): the combined A4 v2.3 card bubbles Q1..Q50 and has short-answer boxes Q51..Q70.",
+    "blank_master_urls": {
+      "index_bubbles_12v": "https://gradeclap.com/cards/combined_a4_v23-index_bubbles_12v.pdf"
+    }
+  }
+}
